@@ -1,0 +1,21 @@
+# Dataset
+text8
+*.zip
+*.txt
+
+# Generated Model Weights & Dictionaries
+word2vec_embeddings.npy
+word2idx.json
+
+# Mac OS System Files
+.DS_Store
+
+# Python Cache (Hidden files Python creates when running)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE Settings
+.vscode/
+.idea/
