@@ -73,4 +73,4 @@ This project uses [uv](https://docs.astral.sh/uv) for Python package management.
 4. Visualize
 After training completes, you can generate the colored PCA cluster plot
    ```bash
-   uv run visualize.py
+   uv run visualization.py

@@ -2,6 +2,7 @@
 text8
 *.zip
 *.txt
+!requirements.txt
 
 # Generated Model Weights & Dictionaries
 word2vec_embeddings.npy
