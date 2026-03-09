@@ -10,11 +10,17 @@ word2idx.json
 # Mac OS System Files
 .DS_Store
 
-# Python Cache (Hidden files Python creates when running)
+# Python Cache
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+
+# Virtual Environments
+venv/
+env/
+.venv/
+.env
 
 # IDE Settings
 .vscode/
